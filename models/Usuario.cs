@@ -11,8 +11,8 @@ namespace UsuarioApi.models
         public int id { get; set; }
         public TipoUsuarioEnum idTipoUsuario { get; set; }
         public int telefone { get; set; }
-        public string nome { get; set; }
-        public string email { get; set; }
-        public string senha { get; set; }
+        public string nome { get; set; } = string.Empty;
+        public string email { get; set; } = string.Empty;
+        public string senha { get; set; } = string.Empty;
     }
 }

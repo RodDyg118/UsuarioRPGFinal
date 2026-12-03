@@ -2,8 +2,8 @@ namespace UsuarioApi.models.Enuns
 {
     public enum TipoUsuarioEnum
     {
-        Cliente,
-        Estabelecimetno,
-        Entregador
+        Cliente=1,
+        Estabelecimetno=2,
+        Entregador=3
     }
 }
